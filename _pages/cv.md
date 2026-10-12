@@ -48,22 +48,21 @@ React / TypeScript · FastAPI · PostgreSQL · Redis / ARQ · LangGraph · pytho
 
 Live access is restricted to the authorized internal network; a [project walkthrough and sample PPTX]({{ '/projects/ai-ppt-generator/' | relative_url }}) are publicly available.
 
-### Agent Workbench — AI application development with LangGraph and RAG
+### Agent Workbench — Agent Harness, Skills and RAG
 **Personal project · October 2026**
 
 [Source](https://github.com/BStronger1/agent-workbench) · [Project overview](/projects/agent-workbench/)
 
-Python / FastAPI · LangChain · LangGraph · PostgreSQL / pgvector · Embedding / RAG · Playwright · Java / Spring Boot · Vue / TypeScript
+LangChain · LangGraph · Agent Skills · PostgreSQL / pgvector · Embedding / RAG · Playwright · Python / FastAPI · Spring Boot · Vue / TypeScript
 
-* Built a LangChain/LangGraph workflow for planning, code generation, browser acceptance, independent review and bounded repair, with single-role and multi-role modes, plan approval and persistent checkpoints. A call journal reuses completed replies and blocks automatic replay of uncertain requests.
-* Implemented RAG with local multilingual embeddings and pgvector, combining Chinese-bigram/keyword and vector retrieval through reciprocal rank fusion, workspace/project filtering, active-memory synchronization and source-ID validation.
-* Developed structured Playwright contracts for checkbox, input, click and result assertions; froze acceptance criteria before generation and fed browser failures and reviewer feedback into the coding role while preserving artifacts and screenshots.
-* Added user-configured models, AES-256-GCM encrypted credentials, bounded queues, token-budget prechecks and per-role usage records while preserving the Java baseline and demo workflow.
-* Verified 29 Java and 20 Python tests plus real pgvector/embedding and browser integration. Evaluated six paired single/multi-role tasks with DMXAPI-deepseek-v4-flash (15 calls, 4/6 accepted) and two cited RAG probes (2/2 passed), preserving failures.
+* Built a LangChain/LangGraph harness for planning, coding, browser acceptance, review and bounded repair, with SQLite checkpoints, a call journal, human approval and token-budget checks. Reuses completed replies and blocks automatic replay of uncertain paid requests.
+* Designed a UI-repair Agent Skill with error-based routing, on-demand reference context and pinned versions. Added a structured literal-edit tool with unique-anchor and non-overlap checks, preserving original HTML, proposed edits and validation traces.
+* Implemented RAG with local 384-dimensional multilingual embeddings and pgvector, combining Chinese-keyword and vector retrieval through RRF, workspace/project isolation and source-ID validation.
+* Conducted 48 real-model calls across development evaluations. On eight fixed scenarios with 16 repairs per variant, skill iteration reduced total tokens from 47,346 to 31,814 (32.8%) while aggregate acceptance stayed at 81.25%; retained failures and a skills-off control.
+* Deployed on private HTTPS with user-configured models and AES-256-GCM encrypted keys; verified 31 Java and 48 Python tests plus browser checks, covering real pgvector/embeddings, skill routing, edit boundaries and recovery.
 
-Deployed on private HTTPS. These authored development scenarios do not establish multi-agent quality gains; no fine-tuning has been performed. [Verification report](https://github.com/BStronger1/agent-workbench/blob/main/docs/GRAPH-LIVE-RESULTS.md)
+The skills-off control accepted 87.5%, so the experimental skill remains opt-in. These non-contemporaneous development comparisons do not establish quality or generalization gains; no fine-tuning was performed. [Skill evaluation and tradeoffs](https://github.com/BStronger1/agent-workbench/blob/main/docs/SKILL-EVALUATION.md) · [Workflow and RAG verification](https://github.com/BStronger1/agent-workbench/blob/main/docs/GRAPH-LIVE-RESULTS.md)
 
-The failed checklist scenario was fixed and passed targeted single-role and multi-role reruns (2/2) with the same model and frozen contracts. Earlier full-evaluation and intermediate failures are preserved. This fix is verified on the full local service chain; server synchronization awaits SSH recovery. [Fix report](https://github.com/BStronger1/agent-workbench/blob/main/docs/CHECKLIST-REGRESSION.md)
 
 Skills
 ======

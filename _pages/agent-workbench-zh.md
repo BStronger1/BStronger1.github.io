@@ -19,7 +19,7 @@ author_profile: true
 - **可执行验收：** Playwright 执行勾选、输入、点击和精确文本/变化断言；验收契约固定后，编码和修复不能修改标准。浏览器证据决定最终结果。
 - **模型与数据边界：** 用户自填接口、模型和 Key；AES-256-GCM 加密配置，凭据不进入状态图。有限队列、预算预检查和角色调用记录约束执行。
 
-Python / FastAPI · LangChain · LangGraph · PostgreSQL / pgvector · Embedding / RAG · Playwright · Java / Spring Boot · Vue / TypeScript
+Python / FastAPI · LangChain · LangGraph · Agent Skills · PostgreSQL / pgvector · Embedding / RAG · Playwright · Java / Spring Boot · Vue / TypeScript
 
 Spring Boot 保留用户空间隔离、API 和队列，Vue 提供工作台界面；FastAPI 仅绑定本机并使用内部认证。业务快照与检查点仍按单实例设计，未实现多实例分布式调度。
 
@@ -31,7 +31,7 @@ Spring Boot 保留用户空间隔离、API 和队列，Vue 提供工作台界面
 
 新版已部署内网 HTTPS；使用 DMXAPI-deepseek-v4-flash 完成 6 项同契约单角色/多角色真实任务（15 次调用，4/6 验收通过）及 2/2 项带引用 RAG 验证。失败记录完整保留，结果仅适用于这些开发场景。 [配对任务、RAG 与调试记录](https://github.com/BStronger1/agent-workbench/blob/main/docs/GRAPH-LIVE-RESULTS.md)
 
-原失败的清单场景已修复，使用同一模型与验收契约，在单角色和多角色下定向复测均通过（2/2）；保留此前完整评测及本轮中间失败。此次修复完成本地完整链路验证，服务器同步待 SSH 恢复。 [修复报告](https://github.com/BStronger1/agent-workbench/blob/main/docs/CHECKLIST-REGRESSION.md)
+新增 Agent Skill 与受控局部补丁工具，支持按错误路由、按需参考资料及版本固定。48 次真实模型调用的开发评测中，Skill 迭代将总 Token 从 47,346 降至 31,814（减少 32.8%），总体通过率同为 81.25%；关闭 Skill 的基线为 87.5%，因此保持可选启用。不是独立泛化基准。 [Skill 评测报告](https://github.com/BStronger1/agent-workbench/blob/main/docs/SKILL-EVALUATION.md)
 
 ![基础链路真实模型生成的研究任务看板]({{ '/images/agent-workbench-live.png' | relative_url }})
 
