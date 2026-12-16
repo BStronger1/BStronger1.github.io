@@ -13,17 +13,44 @@ redirect_from:
 
 Education
 ======
-* M.S. in Cognitive Neuroscience, Beijing Normal University, State Key Laboratory of Cognitive Neuroscience and Learning (in progress)
-* B.S., 20XX
+* **M.S. in Cognitive Neuroscience**, Beijing Normal University, State Key Laboratory of Cognitive Neuroscience and Learning (2025.09 – 2028.06 expected) · First-Class Academic Scholarship
+* **B.Eng. in Information Security**, Tianjin University of Technology (2021.09 – 2025.06) · National Scholarship
 
 Research Interests
 ======
 * Cognitive neuroscience of learning and memory
-* Memory-augmented large language models
-* Retrieval and knowledge organization
+* Memory-augmented large language models and long-horizon agents
+* Multimodal RAG, claim-level grounding, and adaptive routing / test-time scaling
+* LLM post-training (SFT / DPO / GRPO) and AI agent safety
+
+Research Experience
+======
+### HMMEM — Hierarchical Multi-Granularity Memory for Long-Horizon Dialogues
+**First Author · BUPT & BNU Joint Lab · Beijing NSF Project · Under Submission to AAAI 2027**
+
+* Inspired by human episodic-to-semantic consolidation and retrieval gating, designed a hierarchical multi-granularity memory index and adaptive retrieval pipeline to mitigate context noise and stale-fact interference.
+* Achieved **90.45%** on LoCoMo (`+4.16 pp`) and **74.00%** on LongMemEval-S (`+6.40 pp`).
+
+### Multimodal Psychometric Situational Judgment Test Generation (Multimodal PSJT)
+**Core Member · BNU Cognitive Neuroscience Lab**
+
+* Co-designed a Big-Five 4-agent text workflow, OpenIE visual scene-graph builder, and Reflexion video pipeline for structured multimodal psychometric test generation.
+* Outperformed the Krumm (2024) baseline on psychometric reliability and validity metrics.
 
 Projects
 ======
+### [Yangbin AI Agent — Full-Stack Multimodal AI Agent Platform]({{ '/projects/yangbin-ai-agent/' | relative_url }})
+**Independent Engineering Upgrade · December 2026 (Local v1.0.0 Baseline / Live v0.5.0)**
+
+Java 21 / Spring Boot / Spring AI · Node 24 / `pi` SDK · Python 3.12 · Vue 3 / Vite 8 · Electron · PostgreSQL / pgvector / Redis
+
+* **Adaptive Cascade & Router Post-Training:** Built execution-level Speculative Cascade (`+18.33 pp` vs. static on 120-task blind benchmark, McNemar `p = 2.98e-6`, `-39.75%` net cost) and prefix stabilizer (`91.97%` reuse over 200 turns); in an independent 64M MiniMind-3 study (`SFT -> GRPO-Exact -> EU-Decode -> 2-Pass LCP`), reached **`94.5%`** blind accuracy (`-30.4%` cost, GPU latency `422 ms -> 21 ms`).
+* **Coding Agent Loop & SWE-bench Verifier:** Added isolated Best-of-K repair (`28.3% -> 63.3%` on 60 offline tasks), Hunk-level partial Diff + TOCTOU SHA-256, 6-language symbol-dependency graph compression (`9,400 -> 269` chars, `-97.14%`), and standalone CLI; in an independent SWE-bench 500 real-model study, a Qwen3-4B LoRA verifier reached **`79.4%`** OOF across 4 unseen repos (vs. `66.4%` static).
+* **Multimodal RAG 2.0, Adaptive Memory & Grounding:** Shipped native vision pipeline, 5 MB multi-format ingestion, HMMEM-Lite adaptive memory gating (`37.5% -> 79.2%` Recall@3 on 72 multi-hop tasks, zero stale-fact pollution), and `ClaimGroundingVerifier` (`94.87%` hallucination F1, `88.89%` cross-doc conflict F1, `1.13 ms` P95 across 90 Java tasks); independent A5000 Qwen2.5-VL-7B run achieved **`96.9%` R@5** (`2.0x` vs. RapidOCR, `132 ms` TTFT).
+* **Security Firewall, Eval Studio & Chaos Resilience:** Unified Java/Node pre-egress PII guards (`24/24` rule parity) and RAG/MCP prompt-injection firewall (96 red-team cases: **TPR `91.67%` / FPR `0.00%` / F1 `95.65%` / P95 `0.36 ms`**, retaining 4 subtle evasions); built Eval Studio (Paired Bootstrap 95% CI + McNemar gates) and 6-fault chaos suite fixing real EventBus/SSE backpressure bugs; **0 new external dependencies**, **2,046+ offline tests PASS** and `14/14` Doctor PASS.
+
+[Source code](https://github.com/BStronger1/yangbin-ai-agent) · [Live demo (v0.5.0)](https://www.yangbinai.homes/) · [Project details & screenshots]({{ '/projects/yangbin-ai-agent/' | relative_url }})
+
 ### [Recall Agent — Personal AI with User-Controlled Memory]({{ '/projects/recall-agent/' | relative_url }})
 **Personal project · October 2026 · AI-assisted development**
 
@@ -66,9 +93,9 @@ The skills-off control accepted 87.5%, so the experimental skill remains opt-in.
 
 Skills
 ======
-* Programming: Python
-* Machine learning / deep learning
-* Data analysis
+* **Languages:** Python, Java (21), TypeScript / JavaScript, C++, SQL
+* **LLM / Agents & Post-Training:** SFT / DPO / GRPO / LoRA, PyTorch, vLLM, Spring AI, LangChain / LangGraph, MCP / Skills, Multimodal RAG, pgvector, BM25 / RRF, Memory-Augmented Agents
+* **Systems & Reliability:** Spring Boot, FastAPI, Vue 3 / Vite, Node 24, Electron, Playwright, PostgreSQL, Redis, Linux / Nginx / Docker, CRC32 WAL, Chaos Testing & Statistical Evaluation (Bootstrap / McNemar)
 
 Publications
 ======
@@ -76,6 +103,9 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Service and outreach
+Honors & Awards
 ======
-* (Add your academic service, reviewing, or volunteering here.)
+* **National Scholarship** (Undergraduate, China)
+* **First-Class Academic Scholarship**, Beijing Normal University (Graduate)
+* **MCM/ICM Meritorious Winner** (Mathematical Contest in Modeling, International First Prize)
+* **Lanqiao Cup National Software & IT Competition**, C/C++ National Third Prize

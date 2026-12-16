@@ -7,6 +7,18 @@ permalink: /zh/projects/
 author_profile: true
 ---
 
+## [Yangbin AI Agent — 全栈多模态 AI Agent 工程平台]({{ '/zh/projects/yangbin-ai-agent/' | relative_url }})
+
+将执行级 **Speculative Cascade** 级联路由、**Coding Agent Best-of-K & Hunk Diff**、多模态 RAG 2.0、**HMMEM-Lite 自适应图记忆与冲突裁决台**、声明级四态核验、跨端 PII/注入防火墙、**Eval Studio 在线 A/B 门禁**、Work DAG 2.0（HITL 节点审阅）与自研 CRC32 WAL 统一在账号隔离体系内。
+
+**技术栈：** Vue 3 / Vite 8、Python 3.12、Java 21 / Spring Boot / Spring AI、Node 24 / `pi` SDK、Electron、PostgreSQL / pgvector / Redis。
+
+本地 `v1.1.0` 基线在 **0 新增外部依赖**下完成 **2,088+ 离线测试**（Java `1,186` / Node `573` / Python `329`）、`F01–F10` 十轮产品能力闭环、真实 Chrome 三视口 `12/12` 套件及 `yangbin_doctor.py` `14/14` 体检；公网 [www.yangbinai.homes](https://www.yangbinai.homes/) 运行已发布的 `v0.5.0`。
+
+[免登录交互 `/demo`](https://bstronger1.github.io/yangbin-demo/) · [项目详情、基准与实拍]({{ '/zh/projects/yangbin-ai-agent/' | relative_url }}) · [源代码](https://github.com/BStronger1/yangbin-ai-agent) · [线上体验 (v0.5.0)](https://www.yangbinai.homes/)
+
+[![Yangbin AI Agent v1.1.0 旗舰横幅]({{ '/images/yangbin-ai-agent/hero-banner.svg' | relative_url }})]({{ '/zh/projects/yangbin-ai-agent/' | relative_url }})
+
 ## [Recall Agent — 用户可控记忆的个人 AI 助手]({{ '/zh/projects/recall-agent/' | relative_url }})
 
 管理长期偏好、事实和项目背景，将其与近期对话和检索知识结合，并查看回答所使用的依据。自助账号让记忆和个人模型配置能够跨设备使用。

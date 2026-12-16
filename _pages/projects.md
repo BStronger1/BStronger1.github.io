@@ -7,6 +7,18 @@ permalink: /projects/
 author_profile: true
 ---
 
+## [Yangbin AI Agent — Full-Stack Multimodal AI Agent Platform]({{ '/projects/yangbin-ai-agent/' | relative_url }})
+
+Unites execution-level **Speculative Cascade** routing, **Coding Agent Best-of-K & Hunk Diff**, Multimodal RAG 2.0, **HMMEM-Lite adaptive memory & conflict workbench**, claim-level grounding, cross-stack PII/prompt-injection firewalls, **Eval Studio online A/B CI**, Work DAG 2.0 (node-level HITL review), and a self-built CRC32 WAL inside one account-isolated workspace.
+
+**Stack:** Vue 3 / Vite 8, Python 3.12, Java 21 / Spring Boot / Spring AI, Node 24 / `pi` SDK, Electron, PostgreSQL / pgvector / Redis.
+
+The local `v1.1.0` baseline passes **2,088+ offline tests** (Java `1,186` / Node `573` / Python `329`), completes ten functional upgrade rounds (`F01–F10`: Live Artifacts, Visual DAG, AV RAG, Browser Agent, Deep Research, Cron Scheduler, LSP/PR, 3-Tier HMMEM, IDE ACP/Bot Gateway, Team RBAC), `12/12` real-Chrome multi-viewport suites, and `14/14` `yangbin_doctor.py` checks with **0 new external dependencies**; [www.yangbinai.homes](https://www.yangbinai.homes/) runs the released `v0.5.0` build.
+
+[Interactive `/demo`](https://bstronger1.github.io/yangbin-demo/) · [Project walkthrough, benchmarks & screenshots]({{ '/projects/yangbin-ai-agent/' | relative_url }}) · [Source code](https://github.com/BStronger1/yangbin-ai-agent) · [Live demo (v0.5.0)](https://www.yangbinai.homes/)
+
+[![Yangbin AI Agent v1.1.0 Flagship Banner]({{ '/images/yangbin-ai-agent/hero-banner.svg' | relative_url }})]({{ '/projects/yangbin-ai-agent/' | relative_url }})
+
 ## [Recall Agent — Personal AI with User-Controlled Memory]({{ '/projects/recall-agent/' | relative_url }})
 
 Manage long-term preferences, facts and project context, combine them with recent conversations and retrieved knowledge, and inspect the evidence used in each answer. Self-service accounts keep memory and personal model settings available across devices.
